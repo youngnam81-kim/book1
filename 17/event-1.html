@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>자바스크립트 이벤트</title>
+	<link rel="stylesheet" href="css/function.css">
+</head>
+<body>
+	<!-- Do it! HTML 요소에 이벤트 처리기 연결하기 -->
+<ul>
+	<li id="list1"><a href="#" onclick="dd1()">test1</a></li>
+	<li id="list2"><a href="#" onclick="dd2()">test2</a></li>
+	<li id="list3"><a href="#" onclick="dd3()">test3</a></li>
+</ul>
+	<ul>
+
+		<li><a href="#" onclick="button1('btn1');">Green</a></li>
+		<li><a id="btn2" href="#" onclick="changeBg('Orange')">Orange</a></li>
+		<li><a href="#" onclick="changeBg('Purple')">Purple</a></li>
+	</ul>		
+	<div id="result"></div>
+	<script>
+		function dd1(){
+			alert('dd1');
+		}
+		function dd2(){
+			alert('dd2');
+		}
+		function dd3(){
+			alert('dd3');
+		}
+		function button1(btName){
+			alert(btName);
+		}
+		function changeBg(btName){
+			//document.getElementById("btn2").style.backgroundColor = black;
+			let result = document.querySelector('#result');
+			result.style.backgroundColor = btName;
+		}
+	</script>
+</body>
+</html>  
